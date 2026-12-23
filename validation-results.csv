@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal POST input,201,201,PASS,Valid POST body
+T02,Missing required fields,422,422,PASS,"Missing required fields: quantity, reorder_level, role"
+T03,Negative quantity,422,422,PASS,quantity must be a non-negative integer

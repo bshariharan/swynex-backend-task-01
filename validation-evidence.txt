@@ -1,0 +1,30 @@
+Local validation run for the proposed API contract
+Harness: validate_contract.py
+Environment: Python local execution; no external service or production system
+
+[
+  {
+    "test_id": "T01",
+    "test_case": "Normal POST input",
+    "expected": 201,
+    "observed": 201,
+    "pass_fail": "PASS",
+    "evidence": "Valid POST body"
+  },
+  {
+    "test_id": "T02",
+    "test_case": "Missing required fields",
+    "expected": 422,
+    "observed": 422,
+    "pass_fail": "PASS",
+    "evidence": "Missing required fields: quantity, reorder_level, role"
+  },
+  {
+    "test_id": "T03",
+    "test_case": "Negative quantity",
+    "expected": 422,
+    "observed": 422,
+    "pass_fail": "PASS",
+    "evidence": "quantity must be a non-negative integer"
+  }
+]
